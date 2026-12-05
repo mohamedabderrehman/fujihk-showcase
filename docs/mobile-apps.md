@@ -27,8 +27,8 @@ Both apps call the platform API for authenticated business operations. Image upl
 
 Neither FUJI nor FUJI ADMIN has been published on Google Play or the Apple App Store. This repository does not provide installation files or source code. No app-store listing, download link, review status or release date is claimed.
 
-## Interface preview artwork
+## Actual app screenshots
 
-The gallery includes four labeled concept previews: customer home, customer product detail, FUJI ADMIN dashboard and product management. They are drawn from the source-reviewed screen structure and design tokens with synthetic records. They are not screenshots from a running app build. No store listing or installation link is available.
+These are actual screenshots supplied by the project owner from the running FUJI customer app on Android, reviewed on December 5, 2026. The original images are used without generated artwork or visual reconstruction. The account/profile screenshot is omitted because it contains personal contact details. No runtime screenshots of FUJI ADMIN were supplied.
 
-If runtime captures are added later, capture a sanitized build with synthetic catalogue, customer and shipment data. Avoid account names, phone numbers, addresses, order references, credentials, device prompts and internal admin records. Keep runtime screenshots distinct from preview artwork in captions and the capture manifest.
+[Full screenshot gallery](gallery.md).

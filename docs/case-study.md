@@ -42,6 +42,6 @@ flowchart LR
 
 ## Release status and limitations
 
-Neither mobile app is published on Google Play or the Apple App Store. There are no public download links. The private application source and internal administration remain unavailable from this repository. Alongside the public website captures, the gallery contains four labeled, source-based interface preview illustrations using synthetic data. They are concept artwork, not captures from running apps.
+Neither mobile app is published on Google Play or the Apple App Store. There are no public download links. The private application source and internal administration remain unavailable from this repository. The gallery now contains 12 actual Android screenshots of the customer app supplied by the project owner, replacing the earlier preview artwork. No runtime screenshots of the staff app are included in the supplied set.
 
 The public storefront is [fujihk.net](https://fujihk.net/). Website availability does not imply that either mobile app has been released.

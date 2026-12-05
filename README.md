@@ -30,7 +30,7 @@ The separate staff app provides a permission-aware dashboard for selected operat
 - Private web administration: broader super-admin workflows.
 - Shared API and business records connect the applications.
 
-See the [architecture diagram](docs/architecture.svg), [mobile-app case study](docs/mobile-apps.md), [gallery](docs/gallery.md) and [full case study](docs/case-study.md). The source code and internal administration are private. The gallery distinguishes live website captures from source-based mobile interface preview artwork.
+See the [architecture diagram](docs/architecture.svg), [mobile-app case study](docs/mobile-apps.md), [gallery](docs/gallery.md) and [full case study](docs/case-study.md). The source code and internal administration are private. The gallery includes public website captures and actual Android screenshots of the customer app.
 
 ## Public website gallery
 
@@ -38,21 +38,31 @@ See the [architecture diagram](docs/architecture.svg), [mobile-app case study](d
 - [Catalogue](docs/images/catalogue.jpg)
 - [Product detail](docs/images/product-detail.jpg)
 
-## Mobile app interface previews
+## Actual Android customer app screenshots
 
-The following images are labeled concept artwork based on the app layouts and workflows reviewed in the private source. They use synthetic demonstration data and are **not screenshots from a running app build**.
+These are actual screenshots supplied by the project owner from the running FUJI customer app on Android, reviewed on December 5, 2026. The original images are used without generated artwork or visual reconstruction. The account/profile screenshot is omitted because it contains personal contact details. No runtime screenshots of FUJI ADMIN were supplied.
 
-![FUJI customer app home interface preview](docs/images/customer-app-home.jpg)
+### Shopping catalogue
 
-![FUJI customer app product detail interface preview](docs/images/customer-app-product.jpg)
+<img src="docs/images/customer-android-catalogue.jpg" alt="FUJI — Shopping catalogue" width="292" height="640">
 
-![FUJI ADMIN dashboard interface preview](docs/images/fuji-admin-dashboard.jpg)
+### Product details and quantity controls
 
-![FUJI ADMIN product management interface preview](docs/images/fuji-admin-products.jpg)
+<img src="docs/images/customer-android-product.jpg" alt="FUJI — Product details and quantity controls" width="292" height="640">
+
+### Quotation request forms
+
+<img src="docs/images/customer-android-quotation.jpg" alt="FUJI — Quotation request forms" width="292" height="640">
+
+### Manual library
+
+<img src="docs/images/customer-android-manuals.jpg" alt="FUJI — Manual library" width="292" height="640">
+
+[View all 12 app screenshots](docs/gallery.md)
 
 ## Status and scope
 
-The public website is available at [fujihk.net](https://fujihk.net/). Both mobile apps are showcase-only at this time and do not have public installation links. Website images show the public storefront; mobile images are clearly labeled source-based preview artwork. Private customer, staff, order and admin records are not included.
+The public website is available at [fujihk.net](https://fujihk.net/). Both mobile apps are showcase-only at this time and do not have public installation links. Website images show the public storefront; mobile images show the running customer app in the owner-provided Android screenshots. Private customer, staff, order and admin records are not included.
 
 ## License and attribution
 

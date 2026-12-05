@@ -20,22 +20,55 @@
 
 ![تفاصيل المنتج في موقع FUJI](images/product-detail.jpg)
 
-## رسومات معاينة واجهات تطبيقات الهاتف
+## لقطات فعلية لتطبيق العملاء على Android
 
-الصور الأربع التالية **معاينات تصورية مستندة إلى الشيفرة وتستخدم بيانات اصطناعية، وليست لقطات من تطبيقين يعملان فعلياً**. تظهر هذه الصفة على الصور نفسها. ولم يُنشر أي من التطبيقين على Google Play أو Apple App Store.
+هذه لقطات فعلية قدمها مالك المشروع من تطبيق FUJI للعملاء أثناء تشغيله على Android، وراجعتها بتاريخ 5 ديسمبر 2026. استُخدمت الصور الأصلية دون رسومات مولدة أو إعادة بناء للواجهات. استُبعدت شاشة الحساب لأنها تحتوي بيانات اتصال شخصية. لم تُقدَّم لقطات تشغيل لتطبيق FUJI ADMIN.
 
-### تطبيق FUJI للعملاء — الرئيسية والكتالوج
+### ملف الشركة
 
-![معاينة موضحة لواجهة الرئيسية في تطبيق FUJI للعملاء](images/customer-app-home.jpg)
+<img src="images/customer-android-company.jpg" alt="FUJI — ملف الشركة" width="292" height="640">
 
-### تطبيق FUJI للعملاء — تفاصيل المنتج
+### شهادات الشركة
 
-![معاينة موضحة لتفاصيل المنتج في تطبيق FUJI للعملاء](images/customer-app-product.jpg)
+<img src="images/customer-android-certificates.jpg" alt="FUJI — شهادات الشركة" width="292" height="640">
 
-### FUJI ADMIN — لوحة العمليات
+### كتالوج التسوق
 
-![معاينة موضحة للوحة FUJI ADMIN](images/fuji-admin-dashboard.jpg)
+<img src="images/customer-android-catalogue.jpg" alt="FUJI — كتالوج التسوق" width="292" height="640">
 
-### FUJI ADMIN — إدارة المنتجات
+### نظرة المشروع والرؤية والأهداف
 
-![معاينة موضحة لإدارة المنتجات في FUJI ADMIN](images/fuji-admin-products.jpg)
+<img src="images/customer-android-project-overview.jpg" alt="FUJI — نظرة المشروع والرؤية والأهداف" width="292" height="640">
+
+### تفاصيل المنتج وعناصر الكمية
+
+<img src="images/customer-android-product.jpg" alt="FUJI — تفاصيل المنتج وعناصر الكمية" width="292" height="640">
+
+### مشاريع المصاعد والسلالم المتحركة
+
+<img src="images/customer-android-projects.jpg" alt="FUJI — مشاريع المصاعد والسلالم المتحركة" width="292" height="640">
+
+### نماذج طلب عرض السعر
+
+<img src="images/customer-android-quotation.jpg" alt="FUJI — نماذج طلب عرض السعر" width="292" height="640">
+
+### لوجستيات FUJI EXPRESS
+
+<img src="images/customer-android-logistics.jpg" alt="FUJI — لوجستيات FUJI EXPRESS" width="292" height="640">
+
+### مكتبة الأدلة
+
+<img src="images/customer-android-manuals.jpg" alt="FUJI — مكتبة الأدلة" width="292" height="640">
+
+### جدول المعارض
+
+<img src="images/customer-android-expo.jpg" alt="FUJI — جدول المعارض" width="292" height="640">
+
+### سلة التسوق الفارغة
+
+<img src="images/customer-android-cart.jpg" alt="FUJI — سلة التسوق الفارغة" width="292" height="640">
+
+### قنوات دعم العملاء
+
+<img src="images/customer-android-support.jpg" alt="FUJI — قنوات دعم العملاء" width="292" height="640">
+

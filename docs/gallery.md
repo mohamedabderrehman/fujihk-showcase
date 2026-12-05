@@ -20,22 +20,55 @@ These images show pages from the public website at [fujihk.net](https://fujihk.n
 
 ![FUJI public website product detail](images/product-detail.jpg)
 
-## Mobile app interface preview artwork
+## Actual Android customer app screenshots
 
-These four images are **source-based concept previews with synthetic data, not screenshots from running apps**. The labels are part of each image. Neither app has been published to Google Play or the Apple App Store.
+These are actual screenshots supplied by the project owner from the running FUJI customer app on Android, reviewed on December 5, 2026. The original images are used without generated artwork or visual reconstruction. The account/profile screenshot is omitted because it contains personal contact details. No runtime screenshots of FUJI ADMIN were supplied.
 
-### FUJI customer app — home and catalogue
+### Company profile
 
-![Labeled source-based preview of the FUJI customer app home](images/customer-app-home.jpg)
+<img src="images/customer-android-company.jpg" alt="FUJI — Company profile" width="292" height="640">
 
-### FUJI customer app — product detail
+### Company certificates
 
-![Labeled source-based preview of customer product details](images/customer-app-product.jpg)
+<img src="images/customer-android-certificates.jpg" alt="FUJI — Company certificates" width="292" height="640">
 
-### FUJI ADMIN — operations dashboard
+### Shopping catalogue
 
-![Labeled source-based preview of the FUJI ADMIN dashboard](images/fuji-admin-dashboard.jpg)
+<img src="images/customer-android-catalogue.jpg" alt="FUJI — Shopping catalogue" width="292" height="640">
 
-### FUJI ADMIN — product management
+### Project overview, vision and goals
 
-![Labeled source-based preview of FUJI ADMIN product management](images/fuji-admin-products.jpg)
+<img src="images/customer-android-project-overview.jpg" alt="FUJI — Project overview, vision and goals" width="292" height="640">
+
+### Product details and quantity controls
+
+<img src="images/customer-android-product.jpg" alt="FUJI — Product details and quantity controls" width="292" height="640">
+
+### Elevator and escalator projects
+
+<img src="images/customer-android-projects.jpg" alt="FUJI — Elevator and escalator projects" width="292" height="640">
+
+### Quotation request forms
+
+<img src="images/customer-android-quotation.jpg" alt="FUJI — Quotation request forms" width="292" height="640">
+
+### FUJI EXPRESS logistics
+
+<img src="images/customer-android-logistics.jpg" alt="FUJI — FUJI EXPRESS logistics" width="292" height="640">
+
+### Manual library
+
+<img src="images/customer-android-manuals.jpg" alt="FUJI — Manual library" width="292" height="640">
+
+### Exhibition calendar
+
+<img src="images/customer-android-expo.jpg" alt="FUJI — Exhibition calendar" width="292" height="640">
+
+### Empty shopping cart
+
+<img src="images/customer-android-cart.jpg" alt="FUJI — Empty shopping cart" width="292" height="640">
+
+### Customer support channels
+
+<img src="images/customer-android-support.jpg" alt="FUJI — Customer support channels" width="292" height="640">
+
